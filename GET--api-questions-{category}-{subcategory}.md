@@ -4,7 +4,7 @@ This endpoint allows you to filter quiz questions by category and subcategory.
 
 ## Endpoint URL
 
-    GET /api/questions/{category}/{subcategory}
+    GET http://localhost:8081/api/questions/{category}/{subcategory}
 
 ## URL Parameters
 
