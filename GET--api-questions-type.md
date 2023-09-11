@@ -3,7 +3,7 @@
 This endpoint allows you to filter quiz questions by their type.
 
 ## Endpoint URL
-    GET /api/questions/type
+    GET http://localhost:8081/api/questions/type
 
 ## Query Parameters
 
