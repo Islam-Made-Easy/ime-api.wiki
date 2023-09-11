@@ -1,6 +1,4 @@
-# GET /api/questions
-
-API Endpoint: Retrieve All Questions or Paginate Through Them.
+# Retrieve All Questions or Paginate Through Them.
 
 This endpoint allows you to retrieve a list of quiz questions. You can either retrieve all questions or paginate through them to limit the number of results per page.
 
