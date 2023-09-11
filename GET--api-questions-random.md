@@ -4,7 +4,7 @@ This endpoint allows you to retrieve random quiz questions.
 
 ## Endpoint URL
 
-    GET /api/questions/random
+    GET http://localhost:8081/api/questions/random
 
 
 ## Query Parameters
