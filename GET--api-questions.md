@@ -3,7 +3,7 @@
 This endpoint allows you to retrieve a list of quiz questions. You can either retrieve all questions or paginate through them to limit the number of results per page.
 
 ## Endpoint URL
-    localhost:8081/api/questions
+    http://localhost:8081/api/questions
 
 
 This endpoint retrieves all questions or paginated through them.
